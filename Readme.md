@@ -20,9 +20,9 @@ Download the required backbone models from Hugging Face:
 
 ## Step 2. Training and Inference
 
-### Training LEAR Method
+### Training FOREVER Method
 
-To fine-tune the models using our LEAR method, run the following commands:
+To fine-tune the models using our FOREVER method, run the following commands:
 
 **For Qwen models:**
 ```bash
