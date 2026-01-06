@@ -1,6 +1,6 @@
-# LEAR
+# FOREVER
 
-Thank you for your interest in our work! This repository contains the original implementation of "LEAR: Learning Ebbinghaus-inspired Aligned Replay for Language Model Continual Learning".
+Thank you for your interest in our work! This repository contains the original implementation of "FOREVER: Forgetting Curve-Inspired Memory Replay for Language Model Continual Learning".
 
 
 **Important**: Please ensure the following package versions:
