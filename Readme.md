@@ -1,6 +1,6 @@
 # FOREVER
 
-Thank you for your interest in our work! This repository contains the original implementation of "FOREVER: Forgetting Curve-Inspired Memory Replay for Language Model Continual Learning", accepted to ACL 2026.
+Thank you for your interest in our work! This repository contains the original implementation of "[FOREVER: Forgetting Curve-Inspired Memory Replay for Language Model Continual Learning](https://arxiv.org/abs/2601.03938)", accepted to ACL 2026.
 
 
 **Important**: Please ensure the following package versions:
