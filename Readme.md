@@ -1,6 +1,6 @@
 # FOREVER
 
-Thank you for your interest in our work! This repository contains the original implementation of "FOREVER: Forgetting Curve-Inspired Memory Replay for Language Model Continual Learning".
+Thank you for your interest in our work! This repository contains the original implementation of "FOREVER: Forgetting Curve-Inspired Memory Replay for Language Model Continual Learning", accepted to ACL 2026.
 
 
 **Important**: Please ensure the following package versions:
@@ -88,5 +88,16 @@ The dataset order is defined by the `get_dataset_order()` function in `utils/dat
 - `--memory_epochs`: Number of epochs for training historical data when replay is triggered
 - `--steps_per_day`: Define 1 day = N steps (default: 24)
 
+
+## Citation
+If this work proves beneficial or use our code for your research, citing our paper would be greatly appreciated.
+```ruby
+@article{feng2026forever,
+  title={FOREVER: Forgetting Curve-Inspired Memory Replay for Language Model Continual Learning},
+  author={Feng, Yujie and Wang, Hao and Li, Jian and Chu, Xu and Kang, Zhaolu and Liu, Yiran and Wang, Yasha and Yu, Philip S and Wu, Xiao-Ming},
+  journal={arXiv preprint arXiv:2601.03938},
+  year={2026}
+}
+```
 
 
